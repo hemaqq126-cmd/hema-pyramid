@@ -272,3 +272,10 @@ html[dir="rtl"] .steps li{padding:0 44px 22px 0}
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
 }
+
+/* solid sheet on phones, and hide the hero whenever a section is open */
+body.panel-open .hero{opacity:0;visibility:hidden}
+@media (max-width:760px){
+  .panel{background:rgba(11,9,8,0.975);backdrop-filter:none}
+  .panel-top{background:rgba(11,9,8,0.99)}
+}
